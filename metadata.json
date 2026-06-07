@@ -1,0 +1,6 @@
+{
+  "name": "Barangay Resident Clearance Portal",
+  "description": "A professional and secure portal for Barangay residents to submit clearance requests online, with a highly interactive secure dashboard for administrators to view, approve, reject, and generate official certificates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
